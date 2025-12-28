@@ -1,0 +1,3 @@
+:HL["/_next/static/chunks/339cfd074cbe9fc0.css","style"]
+:HL["/brand/logo-red.svg","image"]
+0:{"buildId":"v9Xo3oeFxUQI2W6z9V-Zm","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"/_not-found","paramType":null,"paramKey":"/_not-found","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
